@@ -518,11 +518,7 @@
         padding: 16px;
         border-radius: 16px;
         }
-
-        .smallCards:hover {
-        transform: none;
-        box-shadow: none;
-        }
+        
     }
 
     .bottom {
